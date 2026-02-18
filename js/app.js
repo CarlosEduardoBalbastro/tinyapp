@@ -73,7 +73,7 @@ function compressAndRender(img, fileName) {
     
     // Corregir extensión del nombre para Photoshop
     const nameWithoutExt = fileName.split('.').slice(0, -1).join('.');
-    const finalName = nameWithoutExt + ".png";
+    const finalName = nameWithoutExt + ".webp";
 
     // Crear el ID único para la tarjeta
     const id = 'img-' + Math.random().toString(36).substr(2, 9);
